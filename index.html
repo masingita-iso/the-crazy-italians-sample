@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Crazy Italian's | Homemade cannoli at Joburg's markets</title>
+<meta name="description" content="Crisp Sicilian shells, creamy ricotta, real pistachio. Find The Crazy Italian's cannoli at markets and festivals around Johannesburg, or order a box on WhatsApp.">
+<meta name="theme-color" content="#0f0b09">
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/badge.png">
+<link rel="preload" as="image" href="images/hero-cannoli.webp" imagesrcset="images/hero-cannoli-sm.webp 640w, images/hero-cannoli.webp 1012w" imagesizes="(max-width: 800px) 100vw, 56vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@700&family=Hanken+Grotesk:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the cannoli</a>
+
+<header class="top" id="top">
+  <a class="top-logo" href="#top" aria-label="The Crazy Italian's, back to top">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/></svg>
+    <img src="images/wordmark-sm.webp" width="320" height="288" alt="">
+  </a>
+  <nav aria-label="Main">
+    <a href="#flavours">Flavours</a>
+    <a href="#make">Make yours</a>
+    <a href="#find">Find us</a>
+    <a href="#events">Events</a>
+  </nav>
+  <div class="top-act">
+    <a class="top-tel" href="tel:+27829021872">082 902 1872</a>
+    <button class="btn btn-pist btn-box" type="button" data-open-box>Your box <span class="count" data-count>0</span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-copy">
+    <h1><span class="h1-a">Take the</span> <span class="h1-b">Cannoli</span></h1>
+    <!-- The scattered words come straight off the stall banner -->
+    <div class="banner-words" aria-hidden="true">
+      <span style="--x:56%;--y:2%;--s:1.5">Italian</span>
+      <span style="--x:78%;--y:12%;--s:.95">Dessert</span>
+      <span style="--x:61%;--y:20%;--s:1.05">Delicious</span>
+      <span style="--x:2%;--y:96%;--s:1.1">Homemade</span>
+      <span style="--x:25%;--y:92%;--s:1.75">Unique</span>
+      <span style="--x:49%;--y:97%;--s:.9">Light Crispy Pastry</span>
+      <span style="--x:79%;--y:93%;--s:1.2">Sicilian</span>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <p>Crisp shells. Creamy ricotta. Rolled by hand and piled high at Joburg's markets.</p>
+    <div class="btns">
+      <a class="btn btn-pist" href="#make">Make your cannolo</a>
+      <a class="btn btn-line" data-wa="Ciao! I'd like to order some cannoli please." href="https://wa.me/27829021872">WhatsApp us</a>
+    </div>
+  </div>
+  <img class="hero-img" src="images/hero-cannoli.webp" srcset="images/hero-cannoli-sm.webp 640w, images/hero-cannoli.webp 1012w" sizes="(max-width: 800px) 100vw, 56vw" width="1012" height="1084" fetchpriority="high" alt="Three cannoli packed with creamy ricotta and rolled in crushed pistachio">
+  <canvas class="sugar" id="sugar" aria-hidden="true"></canvas>
+</section>
+<div class="awning" aria-hidden="true"></div>
+
+<!-- FLAVOURS -->
+<section class="flavours" id="flavours">
+  <div class="sec-head">
+    <p class="sign">On the counter</p>
+    <h2>Pick a favourite. Good luck.</h2>
+  </div>
+
+  <div class="stack">
+    <article class="flav flav-pist">
+      <div class="flav-text">
+        <h3>Pistachio</h3>
+        <p>Golden shell, ricotta to the edges, then rolled in crushed pistachio until you can't see the cream.</p>
+        <div class="btns">
+          <button class="btn btn-ink" type="button" data-add="pistachio">Add to box</button>
+          <button class="btn btn-ink-line" type="button" data-preset="pistachio">Make it yourself</button>
+        </div>
+      </div>
+      <img src="images/pile.webp" srcset="images/pile-sm.webp 720w, images/pile.webp 1024w" sizes="(max-width: 800px) 100vw, 55vw" width="1024" height="1024" loading="lazy" alt="A wall of pistachio cannoli stacked three high">
+      <span class="tag"><svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90C20 66 3 48 3 27 3 12 14 3 27 3c10 0 18 6 23 15C55 9 63 3 73 3c13 0 24 9 24 24 0 21-17 39-47 63z"/></svg><b>R35</b></span>
+    </article>
+
+    <article class="flav flav-choc">
+      <div class="flav-text">
+        <h3>Traditional Choc</h3>
+        <p>The one Nonna would recognise. Smooth ricotta, fat chocolate drops, a snowfall of icing sugar.</p>
+        <div class="btns">
+          <button class="btn btn-light" type="button" data-add="choc">Add to box</button>
+          <button class="btn btn-line" type="button" data-preset="choc">Make it yourself</button>
+        </div>
+      </div>
+      <img src="images/chocchip.webp" srcset="images/chocchip-sm.webp 720w, images/chocchip.webp 768w" sizes="(max-width: 800px) 100vw, 55vw" width="768" height="1024" loading="lazy" alt="Chocolate chip cannoli stacked on a sugar-dusted board">
+      <span class="tag"><svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90C20 66 3 48 3 27 3 12 14 3 27 3c10 0 18 6 23 15C55 9 63 3 73 3c13 0 24 9 24 24 0 21-17 39-47 63z"/></svg><b>R35</b></span>
+    </article>
+
+    <article class="flav flav-cara">
+      <div class="flav-text">
+        <h3>Caramel Peanut Butter</h3>
+        <p>Not traditional. Not sorry. A dark shell piped full of sweet, salty, silky caramel peanut cream.</p>
+        <div class="btns">
+          <button class="btn btn-ink" type="button" data-add="caramel">Add to box</button>
+          <button class="btn btn-ink-line" type="button" data-preset="caramel">Make it yourself</button>
+        </div>
+      </div>
+      <img src="images/chocpile.webp" srcset="images/chocpile-sm.webp 720w, images/chocpile.webp 768w" sizes="(max-width: 800px) 100vw, 55vw" width="768" height="1024" loading="lazy" alt="Dark cannoli shells filled with caramel-coloured cream at an outdoor market">
+      <span class="tag"><svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90C20 66 3 48 3 27 3 12 14 3 27 3c10 0 18 6 23 15C55 9 63 3 73 3c13 0 24 9 24 24 0 21-17 39-47 63z"/></svg><b>R35</b></span>
+    </article>
+
+    <article class="flav flav-straw">
+      <div class="flav-text">
+        <h3>Strawberry &amp; Cream</h3>
+        <p>From the gourmet range. Blushing pink cream in a dark shell, with a crunchy red finish.</p>
+        <div class="btns">
+          <button class="btn btn-ink" type="button" data-add="strawberry">Add to box</button>
+          <button class="btn btn-ink-line" type="button" data-preset="strawberry">Make it yourself</button>
+        </div>
+      </div>
+      <img src="images/strawberry.webp" srcset="images/strawberry-sm.webp 720w, images/strawberry.webp 960w" sizes="(max-width: 800px) 100vw, 55vw" width="960" height="720" loading="lazy" alt="Strawberry and cream cannoli with a fresh strawberry and whipped cream">
+      <span class="tag"><svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90C20 66 3 48 3 27 3 12 14 3 27 3c10 0 18 6 23 15C55 9 63 3 73 3c13 0 24 9 24 24 0 21-17 39-47 63z"/></svg><b>R35</b></span>
+    </article>
+  </div>
+</section>
+
+<!-- MAKER -->
+<section class="make" id="make" data-step="shell">
+  <div class="make-glow" aria-hidden="true"></div>
+  <div class="make-head">
+    <p class="sign">Welcome to the family</p>
+    <h2>Make your cannolo</h2>
+  </div>
+  <div class="make-stage">
+    <canvas id="cannolo" role="img" aria-label="Your cannolo in 3D, updating as you build it"></canvas>
+    <img class="make-fallback" src="images/pist2.webp" alt="Pistachio cannoli dusted with icing sugar" loading="lazy" width="1400" height="1050" hidden>
+  </div>
+  <div class="dock">
+    <ol class="steps" id="steps">
+      <li><button type="button" data-go="shell">Shell</button></li>
+      <li><button type="button" data-go="cream">Cream</button></li>
+      <li><button type="button" data-go="topping">Topping</button></li>
+      <li><button type="button" data-go="sugar">Sugar</button></li>
+      <li><button type="button" data-go="box">Box it</button></li>
+    </ol>
+    <div class="dock-body">
+      <div class="opts" id="opts" role="radiogroup" aria-label="Choose a shell"></div>
+      <div class="dock-act">
+        <p class="hint" id="hint" aria-live="polite"></p>
+        <button class="btn btn-pist hold" id="hold" type="button"><span class="hold-fill" id="holdFill"></span><span class="hold-label" id="holdLabel">Use this shell</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section class="inside" id="inside">
+  <div class="inside-photo">
+    <img src="images/chevron.webp" srcset="images/chevron-sm.webp 720w, images/chevron.webp 1400w" sizes="(max-width: 800px) 100vw, 50vw" width="1400" height="1749" loading="lazy" alt="Close-up of cannoli filled with ricotta in black and white paper">
+    <span class="dot" style="left:29%;top:72%">1</span>
+    <span class="dot" style="left:53%;top:27.5%">2</span>
+    <span class="dot" style="left:82%;top:71%">3</span>
+    <span class="dot" style="left:15%;top:56.5%">4</span>
+  </div>
+  <div class="inside-text">
+    <p class="sign">It's all in the roll</p>
+    <h2>Four things. No shortcuts.</h2>
+    <ol>
+      <li><h3>Creamy ricotta cheese</h3><p>Thick, smooth and not too sweet. The reason you came back.</p></li>
+      <li><h3>Light, crispy pastry</h3><p>Fried until it blisters, so it cracks when you bite.</p></li>
+      <li><h3>A proper topping</h3><p>Crushed pistachio or big chocolate drops, right to the edges.</p></li>
+      <li><h3>A dusting of sugar</h3><p>It will get on your shirt. Wear it with pride.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FIND US -->
+<section class="find" id="find">
+  <img class="find-bg" src="images/banner.webp" srcset="images/banner-sm.webp 720w, images/banner.webp 959w" sizes="(max-width: 800px) 100vw, 45vw" width="959" height="1199" loading="lazy" alt="The Crazy Italian's tall black cannoli banner at a night market, at sunset">
+  <div class="find-text">
+    <p class="sign">We don't sit still</p>
+    <h2>Follow the black banner</h2>
+    <p class="lead">No shop, no fixed address. The stall pops up at markets and festivals around Johannesburg and Pretoria.</p>
+    <div class="next">
+      <p><b>Where are we this weekend?</b> Ask, and we'll tell you which market and what time.</p>
+      <a class="btn btn-pist" data-wa="Ciao! Where can I find your cannoli stall this weekend?" href="https://wa.me/27829021872">Ask on WhatsApp</a>
+    </div>
+    <h3 class="spots-h">Places you may have met us</h3>
+    <ul class="spots">
+      <li>Bedfordview Night Market</li>
+      <li>The Linden Market</li>
+      <li>Fourways Farmers Market</li>
+      <li>Mall of Africa</li>
+      <li>Melrose Arch Christmas Market</li>
+      <li>Emperors Palace food festival</li>
+      <li>Italian Republic Day Festival</li>
+      <li>La Sagra</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <div class="sec-head">
+    <p class="sign">Bring us along</p>
+    <h2>Your party needs a cannoli guy</h2>
+  </div>
+  <div class="bento">
+    <article class="tile tile-photo tile-stall">
+      <img src="images/stall.webp" srcset="images/stall-sm.webp 720w, images/stall.webp 1400w" sizes="(max-width: 800px) 100vw, 60vw" width="1400" height="1050" loading="lazy" alt="The full stall: striped cloth, wooden crates and hand-lettered flavour signs">
+      <div><h3>The whole stall</h3><p>Crates, striped cloth and cannoli, set up at your wedding, launch or birthday.</p></div>
+    </article>
+    <article class="tile tile-photo">
+      <img src="images/caramel.webp" srcset="images/caramel-sm.webp 720w, images/caramel.webp 810w" sizes="(max-width: 800px) 100vw, 40vw" width="810" height="875" loading="lazy" alt="A wooden tray of wrapped cannoli">
+      <div><h3>Boxes in bulk</h3><p>Trays for the office, the school fundraiser or Sunday lunch with too many cousins.</p></div>
+    </article>
+    <article class="tile tile-coffee">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M22 50h62v22c0 17-12 28-31 28S22 89 22 72z"/><path d="M84 56h8c9 0 14 5 14 12s-5 13-14 13h-9"/><path class="steam" d="M40 38c-6-8 6-12 0-21M56 38c-6-8 6-12 0-21M72 38c-6-8 6-12 0-21"/></svg>
+      <h3>And coffee</h3><p>A cannolo without an espresso is only half a conversation.</p>
+    </article>
+    <form class="tile tile-form" id="eventForm">
+      <h3>Tell us about it</h3>
+      <div class="fields">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>What do you need?
+          <select name="type"><option>The stall at my event</option><option>A bulk order</option><option>Cannoli and coffee</option></select></label>
+        <label>Date<input name="date" type="date"></label>
+        <label>How many people?<input name="guests" inputmode="numeric" pattern="[0-9]*"></label>
+        <label class="wide">Suburb<input name="suburb" autocomplete="address-level2"></label>
+      </div>
+      <button class="btn btn-ink" type="submit">Send on WhatsApp</button>
+      <p class="small">Opens WhatsApp with your message ready. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="wall" aria-label="Photos from the stall">
+  <img src="images/stallpist.webp" srcset="images/stallpist-sm.webp 720w, images/stallpist.webp 1400w" sizes="(max-width: 800px) 50vw, 33vw" width="1400" height="1750" loading="lazy" alt="Pistachio cannoli stacked on the stall counter">
+  <img src="images/pist2.webp" srcset="images/pist2-sm.webp 720w, images/pist2.webp 1400w" sizes="(max-width: 800px) 100vw, 45vw" width="1400" height="1050" loading="lazy" alt="Pistachio cannoli under a thick layer of icing sugar">
+  <img src="images/night.webp" srcset="images/night-sm.webp 720w, images/night.webp 959w" sizes="(max-width: 800px) 50vw, 25vw" width="959" height="1199" loading="lazy" alt="Cannoli on a table at a night market">
+  <img src="images/bw.webp" srcset="images/bw-sm.webp 720w, images/bw.webp 901w" sizes="(max-width: 800px) 50vw, 25vw" width="901" height="1126" loading="lazy" alt="Black and white photo of cannoli, chocolate drops and heart-shaped signs">
+  <img src="images/sign.webp" srcset="images/sign-sm.webp 720w, images/sign.webp 960w" sizes="(max-width: 800px) 50vw, 33vw" width="960" height="720" loading="lazy" alt="Sugar-covered cannoli behind a hand-painted Pistachio sign">
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div>
+    <p class="sign">Before you ask</p>
+    <h2>Questions, capisce?</h2>
+  </div>
+  <div class="qs">
+    <details open><summary>Do you have a shop I can visit?</summary><p>No. We pop up at markets and festivals. Send us a WhatsApp and we'll tell you where the stall is next.</p></details>
+    <details><summary>How do I order from this site?</summary><p>Fill your box, then press send. Your order opens as a WhatsApp message to us, and we reply to agree on the total, collection or delivery, and payment.</p></details>
+    <details><summary>Can you come to my event?</summary><p>That's one of our favourite things. Send the date, the suburb and a rough number of people using the form above.</p></details>
+    <details><summary>What about allergies?</summary><p>Our cannoli contain wheat and dairy, and we work with pistachios and peanuts on the same counter. Please tell us about any allergy before you order.</p></details>
+    <details><summary>How long do cannoli keep?</summary><p>They're at their best the day they're filled, while the shell still cracks. They rarely last that long.</p></details>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <img src="images/wordmark.webp" width="1000" height="900" loading="lazy" alt="The Crazy Italian's">
+  <div>
+    <h2>Still here? Go get a cannolo.</h2>
+    <div class="btns">
+      <a class="btn btn-ink" data-wa="Ciao! I'd like to order some cannoli please." href="https://wa.me/27829021872">Order on WhatsApp</a>
+      <a class="btn btn-ink-line" href="tel:+27829021872">Call 082 902 1872</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <p class="foot-line">Homemade Italian cannoli,<br>at markets and festivals.</p>
+    <ul>
+      <li><a href="tel:+27829021872">082 902 1872</a></li>
+      <li><a href="mailto:info@sweetlemoncatering.co.za">info@sweetlemoncatering.co.za</a></li>
+      <li>Beyers Naude, Randburg</li>
+    </ul>
+    <ul>
+      <li><a href="https://www.facebook.com/thecrazyitalians/" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.instagram.com/thecrazyitalians/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+  </div>
+  <p class="small">Sample website by ISO. Flavours and prices come from the stall's own photos and still need to be confirmed by The Crazy Italian's.</p>
+</footer>
+
+<!-- MOBILE BAR -->
+<div class="bar">
+  <a href="tel:+27829021872">Call</a>
+  <a data-wa="Ciao! I'd like to order some cannoli please." href="https://wa.me/27829021872">WhatsApp</a>
+  <button type="button" data-open-box>Box <span class="count" data-count>0</span></button>
+</div>
+
+<!-- BOX -->
+<dialog class="box" id="box" aria-labelledby="boxTitle">
+  <div class="box-lid" aria-hidden="true"></div>
+  <div class="box-in">
+    <header><h2 id="boxTitle">Your box</h2><button type="button" class="box-x" data-close-box aria-label="Close box">&times;</button></header>
+    <ul class="box-list" id="boxList"></ul>
+    <p class="box-empty" id="boxEmpty">Empty. That's no way to treat a box. <a href="#flavours" data-close-box>Pick a flavour</a> or <a href="#make" data-close-box>make your own</a>.</p>
+    <div class="box-foot" id="boxFoot">
+      <p><span>Estimated total</span><b id="boxTotal">R0</b></p>
+      <a class="btn btn-pist" id="boxSend" href="https://wa.me/27829021872" target="_blank" rel="noopener">Send order on WhatsApp</a>
+      <p class="small">We confirm the price and collection with you before anything is made.</p>
+    </div>
+  </div>
+</dialog>
+<p class="toast" id="toast" role="status"></p>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
